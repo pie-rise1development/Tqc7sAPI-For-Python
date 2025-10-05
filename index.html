@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Tqc7sAPI</title>
+</head>
+<body>
+    {% for i in users %}
+    <p class="Электронная почта участника API: ">{{ i['email'] }}</p>
+    <p class="ID участника API: ">{{ i['id'] }}</p>
+    {% endfor %}
+</body>
+</html>
